@@ -1,83 +1,58 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=14F195&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+Nares!+👋;Full-Stack+Engineer;Cybersecurity+Researcher;Business+Developer" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:14F195&height=180&section=header&text=Nareswara&fontSize=48&fontColor=FFFFFF&fontAlignY=35" width="100%" alt="Nareswara" />
 
-<p>
-  Currently pursuing a Master's degree in <b>Cyber Security and Forensics</b> at Telkom University.<br>
-  I bridge the gap between robust technical implementation, rigorous security standards, and strategic business growth.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14F195&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nares!+%F0%9F%91%8B;I+build+full-stack+apps...;...then+I+try+to+break+them.;AppSec+%C2%B7+Full-Stack+%C2%B7+Web3" alt="Hi, I'm Nares. I build full-stack apps, then I try to break them." />
 
----
+**M.Sc. Cyber Security & Digital Forensics, Telkom University**
 
-### 🛡️ Research Focus
-
-**DeFi Security:** Developing mitigation frameworks for Double Spending and Replay attacks in Cross-chain Bridges.<br>
-**Blockchain & Web3:** Smart contract auditing and secure decentralized architecture.
-
----
-
-### 💻 Technical Expertise
-
-<p>
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next JS" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express" />
-  <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=Wireshark&logoColor=white" alt="Wireshark" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" alt="Ethereum" />
-  <img src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Solana-14F195?style=for-the-badge&logo=solana&logoColor=black" alt="Solana" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<a href="https://github.com/MDPN23">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MDPN23&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Activity Graph" width="90%" />
-</a>
-
-<br>
----
-
-### 🏃 Beyond the Code
-
-<br>  
-  - 👟 **Running:** Pounding the pavement and currently training for stress release.
-  - 🏎️ **F1 Enthusiast:** Cheering for McLaren on race weekends! *Are you papayas??* 🧡
-  - 🍳 **Cooking:** Experimenting with *Masakan Nusantara* (Indonesian Cuisine)
-  <br>
-
----
-
-### 📧 Let's Connect!
-
-Based in Bandung / Yogyakarta, Indonesia.<br>
-*Looking for collaborations on Cybersecurity research, Web3 projects, or Full-stack development.*
-
-<br>
-
-<a href="mailto:mdpnnareswara@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/muhammad-dzikri-pandu-nareswara/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br><br>
-<i>"Building secure systems, one block at a time."</i>
+[![Portfolio](https://img.shields.io/badge/mdpn.my.id-14F195?style=for-the-badge&logo=googlechrome&logoColor=0D1117)](https://mdpn.my.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-dzikri-pandu-nareswara/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdpnnareswara@gmail.com)
 
 </div>
+
+---
+
+### 🚀 Things I Built
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🛡️ [**Eidolon**](https://github.com/MDPN23/Eidolon) | Detection-as-code with a guardrailed SOAR engine | Python · DuckDB · Pydantic |
+| 🔐 [**Aetheris**](https://github.com/MDPN23/aetheris-iam) | Zero Trust IAM for microservices | Envoy mTLS · Keycloak · OPA |
+| 🎬 [**veditor**](https://github.com/MDPN23/veditor) | Local AI pipeline for short-form video | TypeScript · Remotion · FFmpeg |
+
+### 🔬 Research
+
+- **CANB** (thesis, in progress): stopping replay and double-spend attacks on DeFi bridges
+- 🏆 **IEEE SCOReD 2024 Best Paper**: AES-256 encryption for population data
+
+### 🧰 Loadout
+
+<div align="center">
+
+**Build**<br>
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,nestjs,graphql,py,postgres,docker,solidity&perline=11" alt="TypeScript, Next.js, React, Tailwind, Node.js, NestJS, GraphQL, Python, PostgreSQL, Docker, Solidity" />
+
+**Break & defend**<br>
+<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge" alt="Nmap" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Nuclei-8B5CF6?style=for-the-badge" alt="Nuclei" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Wazuh-005EB8?style=for-the-badge" alt="Wazuh" />
+<img src="https://img.shields.io/badge/OpenVAS-4DB33D?style=for-the-badge" alt="OpenVAS" />
+
+</div>
+
+### 📡 Telemetry
+
+<!-- ACT:START -->
+<!-- ACT:END -->
+
+### 🏃 Beyond the Terminal
+
+👟 Training for a marathon · 🏎️ McLaren on race weekends 🧡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14F195,100:0D1117&height=100&section=footer" width="100%" alt="" />
