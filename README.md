@@ -49,6 +49,26 @@
 ### 📡 Telemetry
 
 <!-- ACT:START -->
+```mermaid
+xychart-beta
+  title "Contributions per week, last 12 weeks"
+  x-axis [W1, W2, W3, W4, W5, W6, W7, W8, W9, W10, W11, W12]
+  y-axis "Contributions"
+  bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+```
+
+**Where the commits went**
+
+- [zacreative-main/company-profile](https://github.com/zacreative-main/company-profile): 22 commits
+- [accellabsmain/zacreative](https://github.com/accellabsmain/zacreative): 9 commits
+- [MDPN23/portfolio](https://github.com/MDPN23/portfolio): 5 commits
+- [MDPN23/veditor](https://github.com/MDPN23/veditor): 2 commits
+- [MDPN23/aeetheris-mvp](https://github.com/MDPN23/aeetheris-mvp): 2 commits
+- [MDPN23/Eidolon](https://github.com/MDPN23/Eidolon): 2 commits
+- [yuniariherbal/erp-yuniari](https://github.com/yuniariherbal/erp-yuniari): 2 commits
+- [MDPN23/instagram-skill](https://github.com/MDPN23/instagram-skill): 2 commits
+- [MDPN23/ledgerguard](https://github.com/MDPN23/ledgerguard): 1 commits
+- [MDPN23/MDPN23](https://github.com/MDPN23/MDPN23): 1 commits
 <!-- ACT:END -->
 
 ### 🏃 Beyond the Terminal
